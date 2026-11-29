@@ -51,7 +51,7 @@ Start with the place you would most like to be. If a scene feels too empty, choo
 3. Let the lulls be. The quiet stretches are not gaps in the sound; they are the sound.
 4. Set the sleep timer, or let it run while you read, unwind, or drift off.
 
-The same scene works earlier in the evening, too — a calm backdrop for reading, slow hobbies, or quiet work, precisely because it asks so little of your attention.
+The same scene works earlier in the evening, too — a calm backdrop for reading, slow hobbies, or quiet work, because it asks so little of your attention.
 
 ## When snow is the right choice
 
