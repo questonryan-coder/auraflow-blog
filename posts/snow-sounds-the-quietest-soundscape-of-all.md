@@ -30,7 +30,7 @@ Anyone who has stepped outside after fresh snowfall knows the effect. Snow absor
 
 A snow soundscape recreates that feeling indoors. A quiet bedroom is rarely truly quiet — pipes, footsteps, a neighbour's television, traffic. Each small sound stands out against silence. A low snow scene sits underneath the room and softens those interruptions without covering them in a loud, flat layer.
 
-It also helps that snow carries no urgency. Rain can sound busy. A storm asks for attention. Snow is associated with staying in, slowing down, and having nowhere to be — the sound tells you the evening is allowed to be unhurried.
+It also helps that snow carries no urgency. Rain can sound busy. A storm asks for attention. Snow means staying in, slowing down, and having nowhere to be — the evening is allowed to be unhurried.
 
 ## Choosing your snowfall
 
