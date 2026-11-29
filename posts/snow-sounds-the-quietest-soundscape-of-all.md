@@ -22,7 +22,7 @@ The base is a soft, low hush. Falling snow has almost no sound of its own, so th
 
 Over that hush comes wind, kept gentle and slow. It moves in long, easy swells rather than gusts, brushing past eaves or bare branches. In an open version, it stays plain and airy, closer to the spacious feel of [Mountain Wind Sounds: High-Altitude Calm](../mountain-wind-sounds-high-altitude-calm/).
 
-Details, when they appear, are sparse and far off. A branch creaking softly. A distant, muffled sound from down the road. Then quiet again. A snow soundscape stops working the moment it gets busy — the calm lives in how little happens, and how slowly.
+Details are sparse and far off. A branch creaking softly. A distant, muffled sound from down the road. Then quiet again. A snow soundscape stops working when it gets busy — the calm lives in how little happens, and how slowly.
 
 ## Why snow feels so quiet
 
