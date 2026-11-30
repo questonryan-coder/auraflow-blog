@@ -22,3 +22,4 @@
 - 2026-11-26 | How to Mix Your Own Sleep Soundscape, Layer by Layer | https://blog.auraflowfocus.com/how-to-mix-your-own-sleep-soundscape-layer-by-layer/ | IndexNow: 200
 - 2026-11-28 | Desert Night Sounds: Wind, Silence, and Space | https://blog.auraflowfocus.com/desert-night-sounds-wind-silence-and-space/ | IndexNow: 200
 - 2026-11-29 | Snow Sounds: The Quietest Soundscape of All | https://blog.auraflowfocus.com/snow-sounds-the-quietest-soundscape-of-all/ | IndexNow: 200
+- 2026-11-30 | Train Sounds for Sleep: Why the Rhythm Works | https://blog.auraflowfocus.com/train-sounds-for-sleep-why-the-rhythm-works/ | IndexNow: 200
