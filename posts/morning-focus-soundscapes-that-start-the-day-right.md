@@ -34,7 +34,7 @@ Keep the volume modest throughout. Morning sound should sit underneath the room 
 
 ## Morning focus vs morning energy
 
-Not every morning needs the same sound. A slow start before a quiet day of reading or writing calls for something different from the run-up to a busy, meeting-heavy day.
+Not every morning needs the same sound. A slow start before a quiet day of reading calls for something different from the run-up to a busy, meeting-heavy day.
 
 For deep work first thing, choose plain and steady: the sound families in [Sounds for Studying: What Actually Helps You Concentrate](../sounds-for-studying-what-actually-helps-you-concentrate/) — even textures that mask household noise without adding events of their own. Rain, a stream, or soft brown noise all fit.
 
@@ -53,9 +53,9 @@ If that first session is reading-heavy, the pairings in [The Best Sounds for Rea
 
 ## When morning sound is the right choice
 
-Choose a morning soundscape when the start of the day feels ragged — when you wake into noise you didn't choose and spend the first part of the morning reacting instead of settling. It also fits a home that is quiet in the wrong way early on: so still that every small sound lands at full volume.
+Choose a morning soundscape when the start of the day feels ragged — when you wake into noise you didn't choose and spend the morning's first part reacting instead of settling. It also fits a home that is quiet in the wrong way: so still that every small sound lands at full volume.
 
-It is less about the specific scene than about the handover. Sleep ends, the day begins, and instead of a cliff edge between the two, there is a slope — a sound you chose, carrying you down it at your own pace.
+It is less about the scene than about the handover. Sleep ends, the day begins, and instead of a cliff edge between the two, there is a slope — a sound you chose, carrying you down it at your own pace.
 
 ## Try it
 
