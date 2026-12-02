@@ -20,9 +20,7 @@ Morning sound has a different job from night sound. Sleep sounds are meant to di
 
 The base is usually something steady and unhurried: soft rain, a gentle stream, distant surf, or the quiet room tone of a library before it fills. Over that base, a good morning scene allows a little life — birds in the distance, a breeze in the leaves, water over stones. These details say "daytime" without demanding attention.
 
-Avoid anything with an edge: sudden sounds, busy scenes, anything you find yourself actively listening to. If the soundscape is the most interesting thing in the room, it is doing the morning's job backwards — it should make space for your plans, not fill it.
-
-For the waking-up end of the morning, [Can Sound Help You Wake Up Gently? Dawn Soundscapes](../can-sound-help-you-wake-up-gently-dawn-soundscapes/) covers dawn sounds that rise gradually instead of jolting you awake.
+Avoid anything with an edge: sudden sounds, busy scenes, anything you find yourself actively listening to. If the soundscape is the most interesting thing in the room, it is doing the morning's job backwards — it should make space for your plans, not fill it. For dawn sounds that rise gradually instead of jolting you awake, see [Can Sound Help You Wake Up Gently? Dawn Soundscapes](../can-sound-help-you-wake-up-gently-dawn-soundscapes/).
 
 ## Building a morning sound routine
 
