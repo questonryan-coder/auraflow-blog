@@ -24,3 +24,4 @@
 - 2026-11-29 | Snow Sounds: The Quietest Soundscape of All | https://blog.auraflowfocus.com/snow-sounds-the-quietest-soundscape-of-all/ | IndexNow: 200
 - 2026-11-30 | Train Sounds for Sleep: Why the Rhythm Works | https://blog.auraflowfocus.com/train-sounds-for-sleep-why-the-rhythm-works/ | IndexNow: 200
 - 2026-12-01 | Deep-Sea and Underwater Sounds for Deep Sleep | https://blog.auraflowfocus.com/deep-sea-and-underwater-sounds-for-deep-sleep/ | IndexNow: 200
+- 2026-12-02 | Morning Focus: Soundscapes That Start the Day Right | https://blog.auraflowfocus.com/morning-focus-soundscapes-that-start-the-day-right/ | IndexNow: 200
