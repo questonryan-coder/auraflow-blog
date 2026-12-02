@@ -10,7 +10,7 @@ related: can-sound-help-you-wake-up-gently-dawn-soundscapes, sounds-for-studying
 
 Most people think of soundscapes as a way to end the day. But the morning has its own sound problem. The house is full of small, sharp noises: a kettle clicking off, a door, traffic starting up outside, a phone lighting up with the day's first demands. Jumping straight from sleep into that, and then straight into work, is a jarring way to begin.
 
-A morning soundscape gives the day a gentler on-ramp. Instead of silence punctured by interruptions, you get one steady, chosen layer of sound that carries you from waking, through coffee and getting ready, and into your first focused work.
+A morning soundscape gives the day a gentler on-ramp. Instead of silence punctured by interruptions, you get one steady, chosen layer of sound that carries you from waking through coffee and into your first focused work.
 
 At AuraFlow, type anything at [auraflowfocus.com](https://auraflowfocus.com) and it builds that sound world live — a dawn scene in your own words, whether you ask for birdsong over a quiet garden or rain on a window while the house wakes up.
 
@@ -30,7 +30,7 @@ A routine works because it repeats. The same sound, at the same point in the mor
 
 A simple version has three parts. First, waking: something soft and brightening while you get up and let light in — dawn birdsong or gentle rain works well here. Second, getting ready: a steadier scene while you dress, make coffee, and look at the day ahead. Third, first work: a focus texture with the details turned down, so the scene supports concentration instead of competing with it.
 
-Keep the volume modest throughout. Morning sound should sit underneath the room — present when you listen for it, easy to forget when you don't. And keep the scene consistent for a while before judging it; a soundscape heard on several mornings running settles in differently from a brand-new one.
+Keep the volume modest throughout. Morning sound should sit underneath the room — present when you listen for it, easy to forget when you don't. And keep the scene consistent for a while before judging it; a soundscape heard several mornings running settles in differently from a new one.
 
 ## Morning focus vs morning energy
 
