@@ -8,7 +8,7 @@ related: can-sound-help-you-wake-up-gently-dawn-soundscapes, sounds-for-studying
 
 # Morning Focus: Soundscapes That Start the Day Right
 
-Most people think of soundscapes as a way to end the day. But the morning has its own sound problem. The house is full of small, sharp noises: a kettle clicking off, a door, traffic starting up outside, a phone lighting up with the day's first demands. Jumping straight from sleep into that, and then straight into work, is a jarring way to begin.
+Most people think of soundscapes as a way to end the day. But the morning has its own sound problem. The house is full of small, sharp noises: a kettle clicking off, a door, traffic starting up outside, a phone lighting up with the day's first demands. Jumping straight from sleep into that is a jarring way to begin.
 
 A morning soundscape gives the day a gentler on-ramp. Instead of silence punctured by interruptions, you get one steady, chosen layer of sound that carries you from waking through coffee and into your first focused work.
 
@@ -65,7 +65,7 @@ Related listening: [Can Sound Help You Wake Up Gently? Dawn Soundscapes](../can-
 
 ### What sounds are best for morning focus?
 
-Steady, unhurried textures with a little daytime life in them — gentle rain, a soft stream, distant birdsong, or quiet surf. The best choice sits underneath your thoughts: present enough to set a mood, calm enough to work over.
+Steady, unhurried textures with a little daytime life — gentle rain, a soft stream, distant birdsong, or quiet surf. The best choice sits underneath your thoughts: present enough to set a mood, calm enough to work over.
 
 ### Should morning sounds be different from sleep sounds?
 
