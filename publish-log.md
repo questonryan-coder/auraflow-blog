@@ -25,3 +25,4 @@
 - 2026-11-30 | Train Sounds for Sleep: Why the Rhythm Works | https://blog.auraflowfocus.com/train-sounds-for-sleep-why-the-rhythm-works/ | IndexNow: 200
 - 2026-12-01 | Deep-Sea and Underwater Sounds for Deep Sleep | https://blog.auraflowfocus.com/deep-sea-and-underwater-sounds-for-deep-sleep/ | IndexNow: 200
 - 2026-12-02 | Morning Focus: Soundscapes That Start the Day Right | https://blog.auraflowfocus.com/morning-focus-soundscapes-that-start-the-day-right/ | IndexNow: 200
+- 2026-12-03 | Sleep Sounds for Shift Workers: Sleeping in Daylight | https://blog.auraflowfocus.com/sleep-sounds-for-shift-workers-sleeping-in-daylight/ | IndexNow: 200
