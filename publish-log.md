@@ -26,3 +26,4 @@
 - 2026-12-01 | Deep-Sea and Underwater Sounds for Deep Sleep | https://blog.auraflowfocus.com/deep-sea-and-underwater-sounds-for-deep-sleep/ | IndexNow: 200
 - 2026-12-02 | Morning Focus: Soundscapes That Start the Day Right | https://blog.auraflowfocus.com/morning-focus-soundscapes-that-start-the-day-right/ | IndexNow: 200
 - 2026-12-03 | Sleep Sounds for Shift Workers: Sleeping in Daylight | https://blog.auraflowfocus.com/sleep-sounds-for-shift-workers-sleeping-in-daylight/ | IndexNow: 200
+- 2026-12-04 | Cafe Sounds for Focus: The Coffee-Shop Effect at Home | https://blog.auraflowfocus.com/cafe-sounds-for-focus-the-coffee-shop-effect-at-home/ | IndexNow: 200
