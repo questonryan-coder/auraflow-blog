@@ -34,7 +34,7 @@ Pink noise sits between white noise and the much deeper brown noise. If pink fee
 
 Played through a small phone speaker, the two can sound surprisingly similar, because a small speaker cannot reproduce much of the low end where pink noise does its work. Through a fuller speaker or headphones, the difference opens up: white noise stays up top, pink noise settles lower and feels rounder.
 
-Your room matters too. Hard floors and bare walls reflect high tones and can make white noise feel harsher than it did in a daytime preview; a soft, furnished room absorbs some of that brightness. Judge both noises in the room, at night, at your real listening volume.
+Your room matters too. Hard floors and bare walls reflect high tones and can make white noise feel harsher than in a daytime preview; a furnished room absorbs some of that brightness. Judge both in the room, at night, at your real volume.
 
 Personal history matters as much as acoustics. If you grew up sleeping with a fan running, the hiss itself may be your cue that the day is over. If you sleep best with rain outside the window, pink noise is nearer to that memory. The sound you already link with rest has a head start.
 
