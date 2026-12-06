@@ -28,3 +28,4 @@
 - 2026-12-03 | Sleep Sounds for Shift Workers: Sleeping in Daylight | https://blog.auraflowfocus.com/sleep-sounds-for-shift-workers-sleeping-in-daylight/ | IndexNow: 200
 - 2026-12-04 | Cafe Sounds for Focus: The Coffee-Shop Effect at Home | https://blog.auraflowfocus.com/cafe-sounds-for-focus-the-coffee-shop-effect-at-home/ | IndexNow: 200
 - 2026-12-05 | A Field Guide to Night Sounds: Owls, Crickets, Distant Thunder | https://blog.auraflowfocus.com/a-field-guide-to-night-sounds-owls-crickets-distant-thunder/ | IndexNow: 200
+- 2026-12-06 | Pink Noise vs White Noise for Sleep: A Closer Look | https://blog.auraflowfocus.com/pink-noise-vs-white-noise-for-sleep-a-closer-look/ | IndexNow: 200
