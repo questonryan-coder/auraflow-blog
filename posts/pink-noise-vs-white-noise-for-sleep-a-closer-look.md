@@ -36,7 +36,7 @@ Played through a small phone speaker, the two can sound surprisingly similar, be
 
 Your room matters too. Hard floors and bare walls reflect high tones and can make white noise feel harsher than in a daytime preview; a furnished room absorbs some of that brightness. Judge both in the room, at night, at your real volume.
 
-Personal history matters as much as acoustics. If you grew up sleeping with a fan running, the hiss itself may be your cue that the day is over. If you sleep best with rain outside the window, pink noise is nearer to that memory. The sound you already link with rest has a head start.
+Personal history matters too. If you grew up sleeping with a fan, the hiss may be your cue that the day is over. If you sleep best with rain outside, pink noise is nearer that memory.
 
 ## How to choose between them
 
