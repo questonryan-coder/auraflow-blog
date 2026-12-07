@@ -4,37 +4,36 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 
 ## Queue (unused)
 
-1. Night Sounds Around the World: Cabins, Coasts, and Forests
-2. What Is Green Noise? The Nature-Forward Noise Color, Explained
-3. Fan Sounds for Sleep: Why a Steady Whoosh Works
-4. Airplane Cabin Noise for Sleep and Long Flights
-5. Library Ambience: The Quiet Focus Sound That Isn't Silent
-6. Masking Snoring With Sound: A Practical, Partner-Friendly Guide
-7. Wind Sounds for Sleep: From Gentle Breeze to Winter Gale
-8. City Rain: Urban Rain Sounds for Apartment Sleepers
-9. Jungle and Rainforest Sounds for Deep Relaxation
-10. River and Stream Sounds: Moving Water for Focus
-11. Waterfall Sounds for Sleep: Steady White Water, Explained
-12. Campfire Sounds: Outdoor Fire for Indoor Sleep
-13. Sounds for Power Naps: Short Sessions That Reset Your Afternoon
-14. ASMR vs Soundscapes: What's the Difference?
-15. Why Silence Feels So Loud at Night
-16. Hotel Room Sound Hacks: Sleeping Well Away From Home
-17. Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn
-18. Dawn Chorus vs Evening Birds: Choosing Your Birdsong
-19. Soundscapes for Writers: Beating the Blank Page
-20. Pomodoro With Sound: Timing Focus Sessions That Stick
-21. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
-22. Sleeping With the TV On? What to Play Instead
-23. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
-24. Focus Sounds for Long Drives and Commutes
-25. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
-26. Sounds for Yoga and Slow Stretching
-27. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
-28. Sounds for Puzzles, Crafts, and Slow Hobbies
-29. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
-30. Too Quiet to Sleep? Finding Your Right Level of Sound
-31. New Year, Better Sleep: A Gentle Sound Routine for January
+1. What Is Green Noise? The Nature-Forward Noise Color, Explained
+2. Fan Sounds for Sleep: Why a Steady Whoosh Works
+3. Airplane Cabin Noise for Sleep and Long Flights
+4. Library Ambience: The Quiet Focus Sound That Isn't Silent
+5. Masking Snoring With Sound: A Practical, Partner-Friendly Guide
+6. Wind Sounds for Sleep: From Gentle Breeze to Winter Gale
+7. City Rain: Urban Rain Sounds for Apartment Sleepers
+8. Jungle and Rainforest Sounds for Deep Relaxation
+9. River and Stream Sounds: Moving Water for Focus
+10. Waterfall Sounds for Sleep: Steady White Water, Explained
+11. Campfire Sounds: Outdoor Fire for Indoor Sleep
+12. Sounds for Power Naps: Short Sessions That Reset Your Afternoon
+13. ASMR vs Soundscapes: What's the Difference?
+14. Why Silence Feels So Loud at Night
+15. Hotel Room Sound Hacks: Sleeping Well Away From Home
+16. Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn
+17. Dawn Chorus vs Evening Birds: Choosing Your Birdsong
+18. Soundscapes for Writers: Beating the Blank Page
+19. Pomodoro With Sound: Timing Focus Sessions That Stick
+20. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
+21. Sleeping With the TV On? What to Play Instead
+22. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
+23. Focus Sounds for Long Drives and Commutes
+24. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
+25. Sounds for Yoga and Slow Stretching
+26. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
+27. Sounds for Puzzles, Crafts, and Slow Hobbies
+28. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
+29. Too Quiet to Sleep? Finding Your Right Level of Sound
+30. New Year, Better Sleep: A Gentle Sound Routine for January
 ## Used
 
 - 2026-11-05 launch set (8 posts): sleep-sounds-that-never-repeat, white-noise-vs-brown-noise-vs-pink-noise, how-to-stop-doomscrolling, rain-sounds-for-sleeping, brown-noise-for-sleep, pink-noise-for-sleep, forest-sounds-for-sleep, ocean-sounds-for-sleep
@@ -67,3 +66,4 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 - 2026-12-04: Cafe Sounds for Focus: The Coffee-Shop Effect at Home — cafe-sounds-for-focus-the-coffee-shop-effect-at-home
 - 2026-12-05: A Field Guide to Night Sounds: Owls, Crickets, Distant Thunder — a-field-guide-to-night-sounds-owls-crickets-distant-thunder
 - 2026-12-06: Pink Noise vs White Noise for Sleep: A Closer Look — pink-noise-vs-white-noise-for-sleep-a-closer-look
+- 2026-12-07: Night Sounds Around the World: Cabins, Coasts, and Forests — night-sounds-around-the-world-cabins-coasts-and-forests
