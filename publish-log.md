@@ -30,3 +30,4 @@
 - 2026-12-05 | A Field Guide to Night Sounds: Owls, Crickets, Distant Thunder | https://blog.auraflowfocus.com/a-field-guide-to-night-sounds-owls-crickets-distant-thunder/ | IndexNow: 200
 - 2026-12-06 | Pink Noise vs White Noise for Sleep: A Closer Look | https://blog.auraflowfocus.com/pink-noise-vs-white-noise-for-sleep-a-closer-look/ | IndexNow: 200
 - 2026-12-07 | Night Sounds Around the World: Cabins, Coasts, and Forests | https://blog.auraflowfocus.com/night-sounds-around-the-world-cabins-coasts-and-forests/ | IndexNow: 200
+- 2026-12-08 | What Is Green Noise? The Nature-Forward Noise Color, Explained | https://blog.auraflowfocus.com/what-is-green-noise-the-nature-forward-noise-color-explained/ | IndexNow: 200
