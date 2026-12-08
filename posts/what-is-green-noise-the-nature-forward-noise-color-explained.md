@@ -22,7 +22,7 @@ Green noise takes a different approach: it gathers its energy around the middle 
 
 ## Why it feels nature-forward
 
-There is a simple familiarity at work. Humans spent a very long time falling asleep within earshot of wind, water, and leaves, and those sounds share green noise's middle-weighted shape. A steady natural wash carries no message and demands no response; nothing in it is about to happen. That uneventfulness is the point. A sound that asks nothing of you is a sound you can stop monitoring, and stopping monitoring is a large part of drifting off.
+There is a simple familiarity at work. Humans spent a very long time falling asleep within earshot of wind, water, and leaves, and those sounds share green noise's middle-weighted shape. A steady natural wash carries no message and demands no response; nothing in it is about to happen. That uneventfulness is the point — a sound that asks nothing of you is one you can stop monitoring, and stopping monitoring is a large part of drifting off.
 
 For the side-by-side picture of the other colors, see [White Noise vs Brown Noise vs Pink Noise](../white-noise-vs-brown-noise-vs-pink-noise/).
 
@@ -30,13 +30,13 @@ For the side-by-side picture of the other colors, see [White Noise vs Brown Nois
 
 At night, green noise works the way other steady sounds do: it gives the room one even layer, so small interruptions — pipes, footsteps, a car passing — land on top of something continuous instead of breaking a silence. Breaks are what the ear notices; an even bed of sound makes each one smaller by comparison.
 
-Green noise suits sleepers who find white noise too sharp and brown noise too heavy. Its middle weight masks well without a hiss in the foreground, and it holds up at low volume, which is where sleep sounds belong: just loud enough to sit underneath the room. If you like the idea but want something softer still, [Pink Noise for Sleep](../pink-noise-for-sleep/) is the gentler neighbor; if you want to go deeper and darker, [Brown Noise for Sleep](../brown-noise-for-sleep/) is the other direction.
+Green noise suits sleepers who find white noise too sharp and brown noise too heavy. Its middle weight masks well without a hiss in the foreground, and it holds up at low volume — just loud enough to sit underneath the room. For something softer still, [Pink Noise for Sleep](../pink-noise-for-sleep/) is the gentler neighbor; for deeper and darker, [Brown Noise for Sleep](../brown-noise-for-sleep/) is the other direction.
 
 It also layers naturally. Green noise under soft rain, or under a quiet forest scene, keeps its steady center while the scene adds the texture — a useful combination if a plain noise bed feels a little bare on its own.
 
 ## Green noise for focus
 
-The same steadiness works in the daytime. An open-plan room, a house with other people in it, or a street outside the window all produce irregular sound — and irregular sound is what pulls attention. A continuous middle-weighted wash smooths those edges without the brightness that can make white noise tiring over a long work session. Because green noise sounds like a place rather than a device, many listeners find it easier to keep on while reading or writing: present, pleasant, and easy to ignore once you settle into the work.
+The same steadiness works in the daytime. Other people in the house, or a street outside the window, produce irregular sound — and irregular sound is what pulls attention. A continuous middle-weighted wash smooths those edges without the brightness that can make white noise tiring over a long session. Because green noise sounds like a place rather than a device, many listeners find it easy to keep on while reading or writing.
 
 ## How to listen tonight
 
@@ -53,11 +53,11 @@ Most listeners compare it to wind through leaves, a river running steadily over 
 
 ### How is green noise different from pink noise?
 
-Pink noise eases off gradually as tones get higher, so it sounds soft and balanced across the whole range. Green noise concentrates its energy in the middle tones and lets both the high and low extremes fall away, which is why it tends to sound more like a natural scene and less like a smooth, even bed.
+Pink noise eases off gradually as tones get higher, so it sounds soft and balanced across the whole range. Green noise concentrates its energy in the middle and lets both extremes fall away, which is why it tends to sound more like a natural scene and less like a smooth, even bed.
 
 ### Is green noise better than white noise for sleep?
 
-Neither is better for everyone. White noise is brighter and covers sharp, high sounds well, but some sleepers find the hiss hard to ignore. Green noise masks with its middle instead, and feels softer over a long night. The better choice is the one you stop noticing in your own room.
+Neither is better for everyone. White noise is brighter and covers sharp, high sounds well, but some sleepers find the hiss hard to ignore. Green noise masks with its middle instead and feels softer over a long night. The better choice is the one you stop noticing.
 
 ### Can I play green noise all night?
 
