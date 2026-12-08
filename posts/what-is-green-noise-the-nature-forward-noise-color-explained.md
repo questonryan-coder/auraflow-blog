@@ -10,7 +10,7 @@ related: pink-noise-for-sleep, white-noise-vs-brown-noise-vs-pink-noise, brown-n
 
 If you have met white noise, pink noise, and brown noise, green noise is the member of the family that points outdoors. It is a steady sound shaped around the middle tones — the range where a lot of natural sound lives — and listeners most often compare it to wind moving through leaves, a river running over stones, or waves heard from a little way back from the shore.
 
-The name is not about the sound being literally green, of course. The noise colors borrow their names from light: just as colors of light differ in how their energy is spread, each noise color spreads its energy across low, middle, and high tones in its own way. Green noise puts its emphasis in the middle, and that middle emphasis is exactly why it tends to remind people of the natural world rather than a machine.
+The name is not about the sound being literally green. The noise colors borrow their names from light: just as colors of light differ in how their energy is spread, each noise color spreads its energy across low, middle, and high tones in its own way. Green noise puts its emphasis in the middle — exactly why it tends to remind people of the natural world rather than a machine.
 
 At AuraFlow, type anything at [auraflowfocus.com](https://auraflowfocus.com) and it builds that sound world live — so you can ask for green noise on its own, or step straight into the leafy, watery places it sounds like.
 
@@ -18,9 +18,7 @@ At AuraFlow, type anything at [auraflowfocus.com](https://auraflowfocus.com) and
 
 Every noise color is a steady wash of sound; what changes is the balance. White noise spreads its energy evenly, which our ears hear as bright and hissy, because hearing is especially sensitive to higher tones. Brown noise leans hard the other way, into a deep, low rumble. Pink noise sits between them, easing the top end off so the sound feels softer and more balanced.
 
-Green noise takes a different approach: instead of spreading out or leaning low, it gathers its energy around the middle tones and lets both extremes fall away. The hiss of white noise is gone, but so is the heavy rumble of brown noise. What is left is a rounded, present sound with body in the center — closer to the band where rustling foliage, flowing water, and distant surf do most of their work.
-
-That is also why descriptions of green noise vary so much. Played one way it suggests leaves in a steady breeze; shaped slightly differently it leans toward a stream or the wash of a shoreline. The middle of the sound spectrum is a busy, familiar neighborhood, and green noise lives right in it.
+Green noise takes a different approach: it gathers its energy around the middle tones and lets both extremes fall away. The hiss of white noise is gone, but so is the heavy rumble of brown noise. What is left is a rounded sound with body in the center — closer to the band where rustling foliage, flowing water, and distant surf do most of their work. That is why descriptions vary so much: played one way it suggests leaves in a breeze; shaped slightly differently it leans toward a stream or a shoreline.
 
 ## Why it feels nature-forward
 
