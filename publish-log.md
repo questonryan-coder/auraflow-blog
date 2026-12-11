@@ -33,3 +33,4 @@
 - 2026-12-08 | What Is Green Noise? The Nature-Forward Noise Color, Explained | https://blog.auraflowfocus.com/what-is-green-noise-the-nature-forward-noise-color-explained/ | IndexNow: 200
 - 2026-12-09 | Fan Sounds for Sleep: Why a Steady Whoosh Works | https://blog.auraflowfocus.com/fan-sounds-for-sleep-why-a-steady-whoosh-works/ | IndexNow: 200
 - 2026-12-10 | Airplane Cabin Noise for Sleep and Long Flights | https://blog.auraflowfocus.com/airplane-cabin-noise-for-sleep-and-long-flights/ | IndexNow: 200
+- 2026-12-11 | Library Ambience: The Quiet Focus Sound That Isn't Silent | https://blog.auraflowfocus.com/library-ambience-the-quiet-focus-sound-that-isnt-silent/ | IndexNow: 200
