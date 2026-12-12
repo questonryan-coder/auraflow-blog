@@ -4,32 +4,31 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 
 ## Queue (unused)
 
-1. Masking Snoring With Sound: A Practical, Partner-Friendly Guide
-2. Wind Sounds for Sleep: From Gentle Breeze to Winter Gale
-3. City Rain: Urban Rain Sounds for Apartment Sleepers
-4. Jungle and Rainforest Sounds for Deep Relaxation
-5. River and Stream Sounds: Moving Water for Focus
-6. Waterfall Sounds for Sleep: Steady White Water, Explained
-7. Campfire Sounds: Outdoor Fire for Indoor Sleep
-8. Sounds for Power Naps: Short Sessions That Reset Your Afternoon
-9. ASMR vs Soundscapes: What's the Difference?
-10. Why Silence Feels So Loud at Night
-11. Hotel Room Sound Hacks: Sleeping Well Away From Home
-12. Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn
-13. Dawn Chorus vs Evening Birds: Choosing Your Birdsong
-14. Soundscapes for Writers: Beating the Blank Page
-15. Pomodoro With Sound: Timing Focus Sessions That Stick
-16. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
-17. Sleeping With the TV On? What to Play Instead
-18. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
-19. Focus Sounds for Long Drives and Commutes
-20. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
-21. Sounds for Yoga and Slow Stretching
-22. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
-23. Sounds for Puzzles, Crafts, and Slow Hobbies
-24. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
-25. Too Quiet to Sleep? Finding Your Right Level of Sound
-26. New Year, Better Sleep: A Gentle Sound Routine for January
+1. Wind Sounds for Sleep: From Gentle Breeze to Winter Gale
+2. City Rain: Urban Rain Sounds for Apartment Sleepers
+3. Jungle and Rainforest Sounds for Deep Relaxation
+4. River and Stream Sounds: Moving Water for Focus
+5. Waterfall Sounds for Sleep: Steady White Water, Explained
+6. Campfire Sounds: Outdoor Fire for Indoor Sleep
+7. Sounds for Power Naps: Short Sessions That Reset Your Afternoon
+8. ASMR vs Soundscapes: What's the Difference?
+9. Why Silence Feels So Loud at Night
+10. Hotel Room Sound Hacks: Sleeping Well Away From Home
+11. Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn
+12. Dawn Chorus vs Evening Birds: Choosing Your Birdsong
+13. Soundscapes for Writers: Beating the Blank Page
+14. Pomodoro With Sound: Timing Focus Sessions That Stick
+15. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
+16. Sleeping With the TV On? What to Play Instead
+17. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
+18. Focus Sounds for Long Drives and Commutes
+19. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
+20. Sounds for Yoga and Slow Stretching
+21. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
+22. Sounds for Puzzles, Crafts, and Slow Hobbies
+23. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
+24. Too Quiet to Sleep? Finding Your Right Level of Sound
+25. New Year, Better Sleep: A Gentle Sound Routine for January
 
 ## Used
 
@@ -68,3 +67,4 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 - 2026-12-09: Fan Sounds for Sleep: Why a Steady Whoosh Works — fan-sounds-for-sleep-why-a-steady-whoosh-works
 - 2026-12-10: Airplane Cabin Noise for Sleep and Long Flights — airplane-cabin-noise-for-sleep-and-long-flights
 - 2026-12-11: Library Ambience: The Quiet Focus Sound That Isn't Silent — library-ambience-the-quiet-focus-sound-that-isnt-silent
+- 2026-12-12: Masking Snoring With Sound: A Practical, Partner-Friendly Guide — masking-snoring-with-sound-a-practical-partner-friendly-guide
