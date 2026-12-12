@@ -23,6 +23,7 @@ SITE_NAME = "AuraFlow Blog"
 SITE_DESC = "Notes on sleep sounds, focus, and study — from AuraFlow, the live-generated soundscape app at auraflowfocus.com."
 APP_URL = "https://auraflowfocus.com"
 GROUP_URL = "https://www.facebook.com/groups/2187306908663017"
+GOOGLE_SITE_VERIFICATION = "oMOG0dkPEqg20I-df1CJ1kxpEDArFjbfTbtKPs2Rmgw"
 
 
 def app_url(campaign, content):
@@ -377,7 +378,11 @@ def index_page(posts):
 <p>Step inside Desert Night, one complete AuraFlow world: hear ten seconds of its real sound, taste the full world for 60 seconds, and keep a world free forever. No signup to start. Pro is $9/month with a 7-day free trial, or $79/year, and unlocks every world in full.</p>
 <a class="btn" href="{app_url('free_10s_test', 'index-cta')}">Hear 10 seconds free</a><a class="btn secondary" href="{app_url('pro', 'index-cta')}">See Pro</a>
 </section>"""
-    return layout(SITE_NAME, SITE_DESC, f"{BASE}/", body_html)
+    extra_head = (
+        f'<meta name="google-site-verification" '
+        f'content="{GOOGLE_SITE_VERIFICATION}">\n'
+    )
+    return layout(SITE_NAME, SITE_DESC, f"{BASE}/", body_html, extra_head)
 
 
 # ----------------------------------------------------------------------------
