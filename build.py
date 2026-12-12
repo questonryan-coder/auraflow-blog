@@ -24,6 +24,22 @@ SITE_DESC = "Notes on sleep sounds, focus, and study — from AuraFlow, the live
 APP_URL = "https://auraflowfocus.com"
 GROUP_URL = "https://www.facebook.com/groups/2187306908663017"
 
+
+def app_url(campaign, content):
+    """UTM-tagged link to the AuraFlow app (homepage = free 10-second test).
+
+    Every clickable blog -> app link goes through here so blog traffic is
+    attributable: utm_source=blog, utm_medium=referral, campaign separates
+    the free-test intent from Pro intent, content names the post + placement.
+    Schema.org author/publisher URLs stay untagged (canonical identity)."""
+    params = urllib.parse.urlencode({
+        "utm_source": "blog",
+        "utm_medium": "referral",
+        "utm_campaign": campaign,
+        "utm_content": content,
+    })
+    return f"{APP_URL}/?{params}"
+
 CSS = """
 :root { color-scheme: dark; }
 * { box-sizing: border-box; }
@@ -59,6 +75,8 @@ th { background: #14142a; color: #f0f0f8; }
 .cta h2 { margin-top: 0; }
 .cta .btn { display: inline-block; margin: 0.5rem 0 0.8rem; padding: 0.55rem 1.1rem; background: #3d5afe; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 600; }
 .cta .btn:hover { background: #5876ff; color: #fff; }
+.cta .btn.secondary { background: transparent; border: 1px solid #3d5afe; color: #9db8ff; margin-left: 0.5rem; }
+.cta .btn.secondary:hover { background: #1a1a3a; color: #c3d4ff; }
 .cta .related { font-size: 0.95rem; color: #a9a9c2; }
 .share { margin-top: 2.2rem; font-size: 0.95rem; color: #a9a9c2; }
 .share .label { margin-right: 0.5rem; }
@@ -201,7 +219,7 @@ def extract_faq(body):
 # Templates
 # ----------------------------------------------------------------------------
 
-def layout(title, description, canonical, body_html, extra_head=""):
+def layout(title, description, canonical, body_html, extra_head="", utm_prefix="index"):
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -223,13 +241,13 @@ def layout(title, description, canonical, body_html, extra_head=""):
 <div class="wrap">
 <header class="site">
 <a class="brand" href="{BASE}/">{SITE_NAME}</a>
-<nav><a href="{BASE}/">All posts</a><a href="{APP_URL}">AuraFlow app</a></nav>
+<nav><a href="{BASE}/">All posts</a><a href="{app_url('free_10s_test', utm_prefix + '-header')}">AuraFlow app</a></nav>
 </header>
 <main>
 {body_html}
 </main>
 <footer class="site">
-<p>From <a href="{APP_URL}">AuraFlow</a> — sound worlds generated live in your browser. Type anything, hear it built. Free to try, no account.</p>
+<p>From <a href="{app_url('free_10s_test', utm_prefix + '-footer')}">AuraFlow</a> — sound worlds generated live in your browser. Type anything, hear it built. Free to try, no account.</p>
 </footer>
 </div>
 </body>
@@ -313,20 +331,32 @@ def post_page(post, by_slug, posts):
         related_html = ('<p class="related">Keep reading: ' + " · ".join(related_links) + "</p>")
     cta = f"""
 <section class="cta">
-<h2>Try it — free, no account</h2>
-<p>Type anything at AuraFlow and it builds that sound world live — rain over the ocean, a quiet forest, brown noise, whatever you name. Your first world is free to keep, and you can take a 60-second taste of the rest. Pro is $9/month or $79/year, with a 7-day free trial on the monthly plan.</p>
-<a class="btn" href="{APP_URL}">Open AuraFlow — free to try</a>
+<h2>Hear 10 seconds — free, no account</h2>
+<p>Step inside Desert Night, one complete AuraFlow world: hear ten seconds of its real sound, taste the full world for 60 seconds, and keep a world free forever. No signup to start. Pro is $9/month with a 7-day free trial, or $79/year, and unlocks every world in full.</p>
+<a class="btn" href="{app_url('free_10s_test', slug + '-cta')}">Hear 10 seconds free</a><a class="btn secondary" href="{app_url('pro', slug + '-cta')}">See Pro</a>
 <p>Talk about it in the <a href="{GROUP_URL}">AuraFlow Sleep &amp; Focus Community</a></p>
 {related_html}
 </section>"""
+    article_html = render_markdown(post["body"])
+    # Tag in-body app links (markdown links + plain-text mentions) so inline
+    # clicks are attributable to this post, same as the CTA/header/footer.
+    inline_url = app_url("free_10s_test", slug + "-inline")
+    article_html = article_html.replace(
+        f'href="{APP_URL}"', f'href="{inline_url}"')
+    article_html = re.sub(
+        r"(?<=[\s(])auraflowfocus\.com(?!</a>)(?=[\s.,;:!?)]|$)",
+        f'<a href="{inline_url}">auraflowfocus.com</a>',
+        article_html,
+    )
     body_html = (
         f'<p class="meta">{post["date"]} · <a href="{BASE}/">AuraFlow Blog</a></p>\n'
-        + render_markdown(post["body"])
+        + article_html
         + share_block(post, url)
         + cta
         + newest_block(posts, "../", exclude_slug=slug)
     )
-    return layout(post["title"], post["description"], url, body_html, extra)
+    return layout(post["title"], post["description"], url, body_html, extra,
+                  utm_prefix=slug)
 
 
 def index_page(posts):
@@ -343,9 +373,9 @@ def index_page(posts):
 </ul>
 {newest_block(posts, "")}
 <section class="cta">
-<h2>Sound, generated live</h2>
-<p>AuraFlow generates every soundscape live in your browser with the Web Audio API. Type anything and hear it built.</p>
-<a class="btn" href="{APP_URL}">Open AuraFlow — free to try</a>
+<h2>Hear 10 seconds — free, no account</h2>
+<p>Step inside Desert Night, one complete AuraFlow world: hear ten seconds of its real sound, taste the full world for 60 seconds, and keep a world free forever. No signup to start. Pro is $9/month with a 7-day free trial, or $79/year, and unlocks every world in full.</p>
+<a class="btn" href="{app_url('free_10s_test', 'index-cta')}">Hear 10 seconds free</a><a class="btn secondary" href="{app_url('pro', 'index-cta')}">See Pro</a>
 </section>"""
     return layout(SITE_NAME, SITE_DESC, f"{BASE}/", body_html)
 
