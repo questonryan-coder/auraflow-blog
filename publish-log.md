@@ -35,3 +35,4 @@
 - 2026-12-10 | Airplane Cabin Noise for Sleep and Long Flights | https://blog.auraflowfocus.com/airplane-cabin-noise-for-sleep-and-long-flights/ | IndexNow: 200
 - 2026-12-11 | Library Ambience: The Quiet Focus Sound That Isn't Silent | https://blog.auraflowfocus.com/library-ambience-the-quiet-focus-sound-that-isnt-silent/ | IndexNow: 200
 - 2026-12-12 | Masking Snoring With Sound: A Practical, Partner-Friendly Guide | https://blog.auraflowfocus.com/masking-snoring-with-sound-a-practical-partner-friendly-guide/ | IndexNow: 200
+- 2026-12-12 | Desert Night: A Bedtime Story — Aura Stories Book 1 Is Live | https://blog.auraflowfocus.com/desert-night-bedtime-story-aura-stories-book-1/ | IndexNow: 200
