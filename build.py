@@ -335,6 +335,7 @@ def post_page(post, by_slug, posts):
 <h2>Hear 10 seconds — free, no account</h2>
 <p>Step inside Desert Night, one complete AuraFlow world: hear ten seconds of its real sound, taste the full world for 60 seconds, and keep a world free forever. No signup to start. Pro is $9/month with a 7-day free trial, or $79/year, and unlocks every world in full.</p>
 <a class="btn" href="{app_url('free_10s_test', slug + '-cta')}">Hear 10 seconds free</a><a class="btn secondary" href="{app_url('pro', slug + '-cta')}">See Pro</a>
+<p>▶ New calm worlds weekly on <a href="https://www.youtube.com/@AuraFlowSleep?sub_confirmation=1">YouTube @AuraFlowSleep — subscribe</a></p>
 <p>Talk about it in the <a href="{GROUP_URL}">AuraFlow Sleep &amp; Focus Community</a></p>
 {related_html}
 </section>"""
@@ -377,6 +378,7 @@ def index_page(posts):
 <h2>Hear 10 seconds — free, no account</h2>
 <p>Step inside Desert Night, one complete AuraFlow world: hear ten seconds of its real sound, taste the full world for 60 seconds, and keep a world free forever. No signup to start. Pro is $9/month with a 7-day free trial, or $79/year, and unlocks every world in full.</p>
 <a class="btn" href="{app_url('free_10s_test', 'index-cta')}">Hear 10 seconds free</a><a class="btn secondary" href="{app_url('pro', 'index-cta')}">See Pro</a>
+<p>▶ New calm worlds weekly on <a href="https://www.youtube.com/@AuraFlowSleep?sub_confirmation=1">YouTube @AuraFlowSleep — subscribe</a></p>
 </section>"""
     extra_head = (
         f'<meta name="google-site-verification" '
