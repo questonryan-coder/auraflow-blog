@@ -37,3 +37,4 @@
 - 2026-12-12 | Masking Snoring With Sound: A Practical, Partner-Friendly Guide | https://blog.auraflowfocus.com/masking-snoring-with-sound-a-practical-partner-friendly-guide/ | IndexNow: 200
 - 2026-12-12 | Desert Night: A Bedtime Story — Aura Stories Book 1 Is Live | https://blog.auraflowfocus.com/desert-night-bedtime-story-aura-stories-book-1/ | IndexNow: 200
 - 2026-12-13 | Wind Sounds for Sleep: From Gentle Breeze to Winter Gale | https://blog.auraflowfocus.com/wind-sounds-for-sleep-from-gentle-breeze-to-winter-gale/ | IndexNow: 200
+- 2026-12-14 | City Rain: Urban Rain Sounds for Apartment Sleepers | https://blog.auraflowfocus.com/city-rain-urban-rain-sounds-for-apartment-sleepers/ | IndexNow: 200
