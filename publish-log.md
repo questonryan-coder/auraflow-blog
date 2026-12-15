@@ -38,3 +38,4 @@
 - 2026-12-12 | Desert Night: A Bedtime Story — Aura Stories Book 1 Is Live | https://blog.auraflowfocus.com/desert-night-bedtime-story-aura-stories-book-1/ | IndexNow: 200
 - 2026-12-13 | Wind Sounds for Sleep: From Gentle Breeze to Winter Gale | https://blog.auraflowfocus.com/wind-sounds-for-sleep-from-gentle-breeze-to-winter-gale/ | IndexNow: 200
 - 2026-12-14 | City Rain: Urban Rain Sounds for Apartment Sleepers | https://blog.auraflowfocus.com/city-rain-urban-rain-sounds-for-apartment-sleepers/ | IndexNow: 200
+- 2026-12-15 | Jungle and Rainforest Sounds for Deep Relaxation | https://blog.auraflowfocus.com/jungle-and-rainforest-sounds-for-deep-relaxation/ | IndexNow: 200
