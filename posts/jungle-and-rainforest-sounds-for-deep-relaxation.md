@@ -10,13 +10,13 @@ related: forest-sounds-for-sleep, rain-sounds-for-sleeping, a-field-guide-to-nig
 
 A rainforest is never quiet, and that is exactly why it can feel so restful. Rain moves through the canopy in layers. Leaves drip long after a shower passes. Frogs keep a low, uneven chorus near the water, insects hum in the warm air, and now and then a bird calls from somewhere you cannot see. Nothing in that mix is asking for your attention, yet the whole place feels awake and held together.
 
-For deep relaxation, that combination matters. A single steady sound can become easy to tune out completely, while a silent room leaves every small household noise exposed. A jungle soundscape sits in between: rich enough to give your mind somewhere gentle to rest, steady enough that no one sound keeps pulling you back.
+For deep relaxation, that combination matters. A silent room leaves every small household noise exposed; a jungle soundscape is rich enough to give your mind somewhere gentle to rest, steady enough that no one sound keeps pulling you back.
 
 ## What you'll hear in a rainforest
 
 Think of the sound in layers, from the top of the canopy down. Up high, rain on broad leaves is soft and diffuse, more a wash than a patter. Closer in, drips fall from leaf to leaf at irregular intervals, each one brief and distinct. Below that sits the living layer — frogs, crickets, and other small voices that swell and settle rather than holding one note. A stream or slow river, if present, adds a low moving bed underneath everything.
 
-That vertical layering is what separates a rainforest from a simple [forest soundscape](../forest-sounds-for-sleep/). A temperate forest at night tends toward wind, sparse birds, and space between sounds. A jungle is denser and wetter, with water and wildlife present at every level. If you like nature sounds but find a quiet forest too empty, the rainforest version fills the gaps without turning busy.
+That layering separates a rainforest from a simple [forest soundscape](../forest-sounds-for-sleep/), which tends toward wind, sparse birds, and space between sounds. A jungle is denser and wetter — if a quiet forest feels too empty, the rainforest fills the gaps without turning busy.
 
 ## Why dense nature sounds feel relaxing
 
@@ -30,7 +30,7 @@ The two moods are quite different, and choosing between them is the main decisio
 
 A nighttime rainforest is lower and slower. The birds mostly drop away, the frogs and insects take over, and rain — if it is there — tends to be steadier and softer. That version pairs well with winding down, stretching, or sleep. It has more in common with the owls and crickets in our [field guide to night sounds](../a-field-guide-to-night-sounds-owls-crickets-distant-thunder/) than with a bright morning chorus.
 
-If you are not sure which you want, start with the night version at low volume. It is the easier of the two to live with for a long stretch, and you can always ask for more birds and daylight later.
+If unsure, start with the night version at low volume — easier to live with for a long stretch.
 
 ## How to shape your own version
 
@@ -43,7 +43,7 @@ A few combinations that tend to work:
 - **Dripping leaves plus insects:** the quietest version, mostly texture, for reading or meditation.
 - **Rain plus distant thunder:** deeper and more dramatic; keep the thunder far away if sudden sounds bother you.
 
-Volume matters more than the exact mix. Keep it low enough that you can forget it is playing, then forget it. If a particular call keeps catching your ear, that layer is too loud or too frequent — turn it down rather than abandoning the scene.
+Volume matters more than the exact mix. Keep it low enough to forget it is playing; if a call keeps catching your ear, turn that layer down rather than abandoning the scene.
 
 ## How to play it tonight
 
