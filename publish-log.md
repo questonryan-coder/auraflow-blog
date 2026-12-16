@@ -39,3 +39,4 @@
 - 2026-12-13 | Wind Sounds for Sleep: From Gentle Breeze to Winter Gale | https://blog.auraflowfocus.com/wind-sounds-for-sleep-from-gentle-breeze-to-winter-gale/ | IndexNow: 200
 - 2026-12-14 | City Rain: Urban Rain Sounds for Apartment Sleepers | https://blog.auraflowfocus.com/city-rain-urban-rain-sounds-for-apartment-sleepers/ | IndexNow: 200
 - 2026-12-15 | Jungle and Rainforest Sounds for Deep Relaxation | https://blog.auraflowfocus.com/jungle-and-rainforest-sounds-for-deep-relaxation/ | IndexNow: 200
+- 2026-12-16 | River and Stream Sounds: Moving Water for Focus | https://blog.auraflowfocus.com/river-and-stream-sounds-moving-water-for-focus/ | IndexNow: 200
