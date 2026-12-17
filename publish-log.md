@@ -40,3 +40,4 @@
 - 2026-12-14 | City Rain: Urban Rain Sounds for Apartment Sleepers | https://blog.auraflowfocus.com/city-rain-urban-rain-sounds-for-apartment-sleepers/ | IndexNow: 200
 - 2026-12-15 | Jungle and Rainforest Sounds for Deep Relaxation | https://blog.auraflowfocus.com/jungle-and-rainforest-sounds-for-deep-relaxation/ | IndexNow: 200
 - 2026-12-16 | River and Stream Sounds: Moving Water for Focus | https://blog.auraflowfocus.com/river-and-stream-sounds-moving-water-for-focus/ | IndexNow: 200
+- 2026-12-17 | Waterfall Sounds for Sleep: Steady White Water, Explained | https://blog.auraflowfocus.com/waterfall-sounds-for-sleep-steady-white-water-explained/ | IndexNow: 200
