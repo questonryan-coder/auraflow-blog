@@ -28,7 +28,7 @@ It also helps that the sound feels like a place rather than a machine. White wat
 
 ## Waterfall, river, or ocean: choosing your water
 
-All moving water masks sound, but the size and shape of it changes the mood:
+All moving water masks sound, but its size and shape change the mood:
 
 - **A waterfall:** the fullest, most even option, with high and low layers at once. Good when the room is the problem — thin walls, street noise, a restless house.
 - **A river or stream:** brighter and more detailed, with gurgles you can pick out. Lovely for focus, though some find the detail keeps them lightly awake.
@@ -59,7 +59,7 @@ White water also sits near the idea behind [green noise](../what-is-green-noise-
 
 ### Are waterfall sounds good for sleep?
 
-Many people find them well suited to bedtime, because the steady white water masks everyday household sounds without asking for attention the way music or voices can. It is a calming backdrop for a sleep routine, in general wellness terms, not a treatment for anything.
+Many people find them well suited to bedtime, because steady white water masks household sounds without asking for attention the way music or voices can. It is a calming backdrop, in general wellness terms, not a treatment for anything.
 
 ### What is the difference between waterfall sounds and white noise?
 
@@ -67,7 +67,7 @@ White noise is an even, machine-like tone across a wide range. A waterfall cover
 
 ### How loud should waterfall sounds be?
 
-Low — just loud enough to sit underneath the room. If you keep noticing the hiss or the churn instead of forgetting the sound is there, turn it down or choose a version heard from farther back. A quiet, steady layer masks distractions better than a loud one, which becomes a distraction itself.
+Low — just loud enough to sit underneath the room. If you keep noticing the hiss instead of forgetting the sound, turn it down or choose a version heard from farther back. A quiet layer masks better than a loud one, which becomes a distraction itself.
 
 ### Do the sounds loop?
 
