@@ -10,7 +10,7 @@ related: river-and-stream-sounds-moving-water-for-focus, ocean-sounds-for-sleep,
 
 A waterfall is one of the fullest sounds in nature. Water pours over rock, breaks into spray, lands in a pool below, and keeps going without pausing or changing its mind. At bedtime, that steadiness is the whole point. It fills a quiet room with one even layer, so small house noises — pipes, footsteps, a door down the hall — have less silence to stand out against.
 
-It is also a sound many people already know how to ignore. Stand near falling water for a while and the mind stops tracking it at all. That quality — present, but not demanding — makes white water a natural sleep backdrop, different from a gentle stream or soft rain.
+It is also a sound people already know how to ignore. Stand near falling water and the mind soon stops tracking it. Present but not demanding — that makes white water a natural sleep backdrop.
 
 ## What you'll hear in a waterfall
 
@@ -71,7 +71,7 @@ Low — just loud enough to sit underneath the room. If you keep noticing the hi
 
 ### Do the sounds loop?
 
-No. At AuraFlow, type anything at auraflowfocus.com and it builds that sound world live, so the water keeps shifting the way real falling water does rather than repeating a fixed track.
+No. At AuraFlow, type anything at auraflowfocus.com and it builds that sound world live, so the water keeps shifting rather than repeating a fixed track.
 
 ### Is AuraFlow free to try?
 
