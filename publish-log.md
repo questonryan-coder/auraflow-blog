@@ -42,3 +42,4 @@
 - 2026-12-16 | River and Stream Sounds: Moving Water for Focus | https://blog.auraflowfocus.com/river-and-stream-sounds-moving-water-for-focus/ | IndexNow: 200
 - 2026-12-17 | Waterfall Sounds for Sleep: Steady White Water, Explained | https://blog.auraflowfocus.com/waterfall-sounds-for-sleep-steady-white-water-explained/ | IndexNow: 200
 - 2026-12-18 | Campfire Sounds: Outdoor Fire for Indoor Sleep | https://blog.auraflowfocus.com/campfire-sounds-outdoor-fire-for-indoor-sleep/ | IndexNow: 200
+- 2026-12-19 | Sounds for Power Naps: Short Sessions That Reset Your Afternoon | https://blog.auraflowfocus.com/sounds-for-power-naps-short-sessions-that-reset-your-afternoon/ | IndexNow: 200
