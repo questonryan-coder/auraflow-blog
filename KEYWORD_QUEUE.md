@@ -4,24 +4,23 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 
 ## Queue (unused)
 
-1. ASMR vs Soundscapes: What's the Difference?
-2. Why Silence Feels So Loud at Night
-3. Hotel Room Sound Hacks: Sleeping Well Away From Home
-4. Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn
-5. Dawn Chorus vs Evening Birds: Choosing Your Birdsong
-6. Soundscapes for Writers: Beating the Blank Page
-7. Pomodoro With Sound: Timing Focus Sessions That Stick
-8. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
-9. Sleeping With the TV On? What to Play Instead
-10. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
-11. Focus Sounds for Long Drives and Commutes
-12. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
-13. Sounds for Yoga and Slow Stretching
-14. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
-15. Sounds for Puzzles, Crafts, and Slow Hobbies
-16. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
-17. Too Quiet to Sleep? Finding Your Right Level of Sound
-18. New Year, Better Sleep: A Gentle Sound Routine for January
+1. Why Silence Feels So Loud at Night
+2. Hotel Room Sound Hacks: Sleeping Well Away From Home
+3. Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn
+4. Dawn Chorus vs Evening Birds: Choosing Your Birdsong
+5. Soundscapes for Writers: Beating the Blank Page
+6. Pomodoro With Sound: Timing Focus Sessions That Stick
+7. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
+8. Sleeping With the TV On? What to Play Instead
+9. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
+10. Focus Sounds for Long Drives and Commutes
+11. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
+12. Sounds for Yoga and Slow Stretching
+13. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
+14. Sounds for Puzzles, Crafts, and Slow Hobbies
+15. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
+16. Too Quiet to Sleep? Finding Your Right Level of Sound
+17. New Year, Better Sleep: A Gentle Sound Routine for January
 
 ## Used
 
@@ -68,3 +67,4 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 - 2026-12-17: Waterfall Sounds for Sleep: Steady White Water, Explained — waterfall-sounds-for-sleep-steady-white-water-explained
 - 2026-12-18: Campfire Sounds: Outdoor Fire for Indoor Sleep — campfire-sounds-outdoor-fire-for-indoor-sleep
 - 2026-12-19: Sounds for Power Naps: Short Sessions That Reset Your Afternoon — sounds-for-power-naps-short-sessions-that-reset-your-afternoon
+- 2026-12-20: ASMR vs Soundscapes: What's the Difference? — asmr-vs-soundscapes-whats-the-difference
