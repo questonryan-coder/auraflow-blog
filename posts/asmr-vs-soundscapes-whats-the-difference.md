@@ -22,7 +22,7 @@ The detail is the point. An ASMR recording is made to be listened to, moment by 
 
 A soundscape is the sound of a place as a whole: rain over a roof and the ground below it, waves and wind together on a shore, leaves, distant birds, and a stream in a forest. No single detail is meant to stand out. The layers sit together the way they would if you were actually there, and the result becomes a background you stop noticing.
 
-That forgettability is what makes soundscapes useful for sleep and work. A steady place-sound softens interruptions — a door closing, traffic passing, a voice in the next room — because those sounds land inside an already living layer instead of against silence. And because nothing in the scene asks for a reaction, your attention is free to let go at night, or to stay on the page during the day.
+That forgettability makes soundscapes useful for sleep and work. A steady place-sound softens interruptions — a door closing, traffic passing, a voice in the next room — because those sounds land inside an already living layer instead of against silence. And because nothing in the scene asks for a reaction, your attention is free to let go at night, or stay on the page by day.
 
 This is the same idea explored in [how to mix your own sleep soundscape](../how-to-mix-your-own-sleep-soundscape-layer-by-layer/): start with an even base, then add only details that belong in the place.
 
