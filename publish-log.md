@@ -44,3 +44,4 @@
 - 2026-12-18 | Campfire Sounds: Outdoor Fire for Indoor Sleep | https://blog.auraflowfocus.com/campfire-sounds-outdoor-fire-for-indoor-sleep/ | IndexNow: 200
 - 2026-12-19 | Sounds for Power Naps: Short Sessions That Reset Your Afternoon | https://blog.auraflowfocus.com/sounds-for-power-naps-short-sessions-that-reset-your-afternoon/ | IndexNow: 200
 - 2026-12-20 | ASMR vs Soundscapes: What's the Difference? | https://blog.auraflowfocus.com/asmr-vs-soundscapes-whats-the-difference/ | IndexNow: 200
+- 2026-12-21 | Why Silence Feels So Loud at Night | https://blog.auraflowfocus.com/why-silence-feels-so-loud-at-night/ | IndexNow: 200
