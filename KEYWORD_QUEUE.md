@@ -4,22 +4,21 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 
 ## Queue (unused)
 
-1. Hotel Room Sound Hacks: Sleeping Well Away From Home
-2. Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn
-3. Dawn Chorus vs Evening Birds: Choosing Your Birdsong
-4. Soundscapes for Writers: Beating the Blank Page
-5. Pomodoro With Sound: Timing Focus Sessions That Stick
-6. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
-7. Sleeping With the TV On? What to Play Instead
-8. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
-9. Focus Sounds for Long Drives and Commutes
-10. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
-11. Sounds for Yoga and Slow Stretching
-12. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
-13. Sounds for Puzzles, Crafts, and Slow Hobbies
-14. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
-15. Too Quiet to Sleep? Finding Your Right Level of Sound
-16. New Year, Better Sleep: A Gentle Sound Routine for January
+1. Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn
+2. Dawn Chorus vs Evening Birds: Choosing Your Birdsong
+3. Soundscapes for Writers: Beating the Blank Page
+4. Pomodoro With Sound: Timing Focus Sessions That Stick
+5. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
+6. Sleeping With the TV On? What to Play Instead
+7. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
+8. Focus Sounds for Long Drives and Commutes
+9. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
+10. Sounds for Yoga and Slow Stretching
+11. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
+12. Sounds for Puzzles, Crafts, and Slow Hobbies
+13. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
+14. Too Quiet to Sleep? Finding Your Right Level of Sound
+15. New Year, Better Sleep: A Gentle Sound Routine for January
 ## Used
 
 - 2026-11-05 launch set (8 posts): sleep-sounds-that-never-repeat, white-noise-vs-brown-noise-vs-pink-noise, how-to-stop-doomscrolling, rain-sounds-for-sleeping, brown-noise-for-sleep, pink-noise-for-sleep, forest-sounds-for-sleep, ocean-sounds-for-sleep
@@ -67,3 +66,4 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 - 2026-12-19: Sounds for Power Naps: Short Sessions That Reset Your Afternoon — sounds-for-power-naps-short-sessions-that-reset-your-afternoon
 - 2026-12-20: ASMR vs Soundscapes: What's the Difference? — asmr-vs-soundscapes-whats-the-difference
 - 2026-12-21: Why Silence Feels So Loud at Night — why-silence-feels-so-loud-at-night
+- 2026-12-22: Hotel Room Sound Hacks: Sleeping Well Away From Home — hotel-room-sound-hacks-sleeping-well-away-from-home

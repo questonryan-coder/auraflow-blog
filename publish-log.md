@@ -45,3 +45,4 @@
 - 2026-12-19 | Sounds for Power Naps: Short Sessions That Reset Your Afternoon | https://blog.auraflowfocus.com/sounds-for-power-naps-short-sessions-that-reset-your-afternoon/ | IndexNow: 200
 - 2026-12-20 | ASMR vs Soundscapes: What's the Difference? | https://blog.auraflowfocus.com/asmr-vs-soundscapes-whats-the-difference/ | IndexNow: 200
 - 2026-12-21 | Why Silence Feels So Loud at Night | https://blog.auraflowfocus.com/why-silence-feels-so-loud-at-night/ | IndexNow: 200
+- 2026-12-22 | Hotel Room Sound Hacks: Sleeping Well Away From Home | https://blog.auraflowfocus.com/hotel-room-sound-hacks-sleeping-well-away-from-home/ | IndexNow: 200
