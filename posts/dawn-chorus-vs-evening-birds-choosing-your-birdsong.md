@@ -53,11 +53,11 @@ For sleep, be honest about how you respond. Some people drift off happily to sof
 
 ### What is the dawn chorus?
 
-The dawn chorus is the burst of birdsong around first light, when many birds sing at once in overlapping, lively phrases. As a soundscape it feels bright and energetic, which is why it suits waking up and starting the day more than winding down.
+The dawn chorus is the burst of birdsong around first light, when many birds sing at once in overlapping, lively phrases. It feels bright and energetic, which is why it suits waking up more than winding down.
 
 ### How is evening birdsong different?
 
-Evening birdsong is thinner and slower. Fewer birds sing, the songs come less often, and there is more quiet space between them. That settled, unhurried feel makes it a natural fit for evenings, reading, and winding down before bed.
+Evening birdsong is thinner and slower: fewer birds, songs less often, more quiet space between them. That settled feel makes it a natural fit for evenings and winding down.
 
 ### Is birdsong good for sleep?
 
