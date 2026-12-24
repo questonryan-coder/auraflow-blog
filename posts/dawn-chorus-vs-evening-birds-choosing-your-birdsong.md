@@ -47,7 +47,7 @@ For sleep, be honest about how you respond. Some people drift off happily to sof
 1. Type "dawn chorus" or "evening birds" — or anything else — at [auraflowfocus.com](https://auraflowfocus.com) and hear it built live, free to try with no account.
 2. Match the scene to the hour: bright and busy for the morning, slow and sparse for the evening.
 3. Keep the volume low: birdsong should sit underneath the room, not on top of it.
-4. Give each version a few tries at its proper time of day before you judge it — birdsong heard at the wrong hour is not a fair test.
+4. Give each version a few tries at its proper time of day before judging it.
 
 ## FAQ
 
