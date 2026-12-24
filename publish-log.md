@@ -47,3 +47,4 @@
 - 2026-12-21 | Why Silence Feels So Loud at Night | https://blog.auraflowfocus.com/why-silence-feels-so-loud-at-night/ | IndexNow: 200
 - 2026-12-22 | Hotel Room Sound Hacks: Sleeping Well Away From Home | https://blog.auraflowfocus.com/hotel-room-sound-hacks-sleeping-well-away-from-home/ | IndexNow: 200
 - 2026-12-23 | Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn | https://blog.auraflowfocus.com/coastal-night-sounds-waves-buoys-and-a-distant-foghorn/ | IndexNow: 200
+- 2026-12-24 | Dawn Chorus vs Evening Birds: Choosing Your Birdsong | https://blog.auraflowfocus.com/dawn-chorus-vs-evening-birds-choosing-your-birdsong/ | IndexNow: 200
