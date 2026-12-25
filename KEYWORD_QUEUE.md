@@ -4,19 +4,19 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 
 ## Queue (unused)
 
-1. Soundscapes for Writers: Beating the Blank Page
-2. Pomodoro With Sound: Timing Focus Sessions That Stick
-3. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
-4. Sleeping With the TV On? What to Play Instead
-5. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
-6. Focus Sounds for Long Drives and Commutes
-7. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
-8. Sounds for Yoga and Slow Stretching
-9. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
-10. Sounds for Puzzles, Crafts, and Slow Hobbies
-11. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
-12. Too Quiet to Sleep? Finding Your Right Level of Sound
-13. New Year, Better Sleep: A Gentle Sound Routine for January
+1. Pomodoro With Sound: Timing Focus Sessions That Stick
+2. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
+3. Sleeping With the TV On? What to Play Instead
+4. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
+5. Focus Sounds for Long Drives and Commutes
+6. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
+7. Sounds for Yoga and Slow Stretching
+8. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
+9. Sounds for Puzzles, Crafts, and Slow Hobbies
+10. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
+11. Too Quiet to Sleep? Finding Your Right Level of Sound
+12. New Year, Better Sleep: A Gentle Sound Routine for January
+
 ## Used
 
 - 2026-11-05 launch set (8 posts): sleep-sounds-that-never-repeat, white-noise-vs-brown-noise-vs-pink-noise, how-to-stop-doomscrolling, rain-sounds-for-sleeping, brown-noise-for-sleep, pink-noise-for-sleep, forest-sounds-for-sleep, ocean-sounds-for-sleep
@@ -67,3 +67,4 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 - 2026-12-22: Hotel Room Sound Hacks: Sleeping Well Away From Home — hotel-room-sound-hacks-sleeping-well-away-from-home
 - 2026-12-23: Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn — coastal-night-sounds-waves-buoys-and-a-distant-foghorn
 - 2026-12-24: Dawn Chorus vs Evening Birds: Choosing Your Birdsong — dawn-chorus-vs-evening-birds-choosing-your-birdsong
+- 2026-12-25: Soundscapes for Writers: Beating the Blank Page — soundscapes-for-writers-beating-the-blank-page
