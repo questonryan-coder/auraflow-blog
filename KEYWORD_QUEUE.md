@@ -4,18 +4,17 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 
 ## Queue (unused)
 
-1. Pomodoro With Sound: Timing Focus Sessions That Stick
-2. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
-3. Sleeping With the TV On? What to Play Instead
-4. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
-5. Focus Sounds for Long Drives and Commutes
-6. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
-7. Sounds for Yoga and Slow Stretching
-8. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
-9. Sounds for Puzzles, Crafts, and Slow Hobbies
-10. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
-11. Too Quiet to Sleep? Finding Your Right Level of Sound
-12. New Year, Better Sleep: A Gentle Sound Routine for January
+1. Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding
+2. Sleeping With the TV On? What to Play Instead
+3. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
+4. Focus Sounds for Long Drives and Commutes
+5. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
+6. Sounds for Yoga and Slow Stretching
+7. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
+8. Sounds for Puzzles, Crafts, and Slow Hobbies
+9. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
+10. Too Quiet to Sleep? Finding Your Right Level of Sound
+11. New Year, Better Sleep: A Gentle Sound Routine for January
 
 ## Used
 
@@ -68,3 +67,4 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 - 2026-12-23: Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn — coastal-night-sounds-waves-buoys-and-a-distant-foghorn
 - 2026-12-24: Dawn Chorus vs Evening Birds: Choosing Your Birdsong — dawn-chorus-vs-evening-birds-choosing-your-birdsong
 - 2026-12-25: Soundscapes for Writers: Beating the Blank Page — soundscapes-for-writers-beating-the-blank-page
+- 2026-12-26: Pomodoro With Sound: Timing Focus Sessions That Stick — pomodoro-with-sound-timing-focus-sessions-that-stick

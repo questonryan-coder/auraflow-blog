@@ -49,3 +49,4 @@
 - 2026-12-23 | Coastal Night Sounds: Waves, Buoys, and a Distant Foghorn | https://blog.auraflowfocus.com/coastal-night-sounds-waves-buoys-and-a-distant-foghorn/ | IndexNow: 200
 - 2026-12-24 | Dawn Chorus vs Evening Birds: Choosing Your Birdsong | https://blog.auraflowfocus.com/dawn-chorus-vs-evening-birds-choosing-your-birdsong/ | IndexNow: 200
 - 2026-12-25 | Soundscapes for Writers: Beating the Blank Page | https://blog.auraflowfocus.com/soundscapes-for-writers-beating-the-blank-page/ | IndexNow: 200
+- 2026-12-26 | Pomodoro With Sound: Timing Focus Sessions That Stick | https://blog.auraflowfocus.com/pomodoro-with-sound-timing-focus-sessions-that-stick/ | IndexNow: 200
