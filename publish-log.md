@@ -50,3 +50,4 @@
 - 2026-12-24 | Dawn Chorus vs Evening Birds: Choosing Your Birdsong | https://blog.auraflowfocus.com/dawn-chorus-vs-evening-birds-choosing-your-birdsong/ | IndexNow: 200
 - 2026-12-25 | Soundscapes for Writers: Beating the Blank Page | https://blog.auraflowfocus.com/soundscapes-for-writers-beating-the-blank-page/ | IndexNow: 200
 - 2026-12-26 | Pomodoro With Sound: Timing Focus Sessions That Stick | https://blog.auraflowfocus.com/pomodoro-with-sound-timing-focus-sessions-that-stick/ | IndexNow: 200
+- 2026-12-27 | Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding | https://blog.auraflowfocus.com/wind-chimes-and-bells-slow-sparse-sounds-for-unwinding/ | IndexNow: 200
