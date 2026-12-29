@@ -4,15 +4,14 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 
 ## Queue (unused)
 
-1. Greenhouse Sounds: Water, Leaves, and Glasshouse Calm
-2. Focus Sounds for Long Drives and Commutes
-3. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
-4. Sounds for Yoga and Slow Stretching
-5. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
-6. Sounds for Puzzles, Crafts, and Slow Hobbies
-7. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
-8. Too Quiet to Sleep? Finding Your Right Level of Sound
-9. New Year, Better Sleep: A Gentle Sound Routine for January
+1. Focus Sounds for Long Drives and Commutes
+2. Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet
+3. Sounds for Yoga and Slow Stretching
+4. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
+5. Sounds for Puzzles, Crafts, and Slow Hobbies
+6. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
+7. Too Quiet to Sleep? Finding Your Right Level of Sound
+8. New Year, Better Sleep: A Gentle Sound Routine for January
 
 ## Used
 
@@ -68,3 +67,4 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 - 2026-12-26: Pomodoro With Sound: Timing Focus Sessions That Stick — pomodoro-with-sound-timing-focus-sessions-that-stick
 - 2026-12-27: Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding — wind-chimes-and-bells-slow-sparse-sounds-for-unwinding
 - 2026-12-28: Sleeping With the TV On? What to Play Instead — sleeping-with-the-tv-on-what-to-play-instead
+- 2026-12-29: Greenhouse Sounds: Water, Leaves, and Glasshouse Calm — greenhouse-sounds-water-leaves-and-glasshouse-calm

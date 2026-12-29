@@ -53,3 +53,4 @@
 - 2026-12-27 | Wind Chimes and Bells: Slow, Sparse Sounds for Unwinding | https://blog.auraflowfocus.com/wind-chimes-and-bells-slow-sparse-sounds-for-unwinding/ | IndexNow: 200
 2026-12-27 | Read Desert Night, Then Sleep Inside It — The Book and the World, Together | https://blog.auraflowfocus.com/read-desert-night-then-sleep-inside-it/ | IndexNow: submitted (book push pass, not a queue topic)
 - 2026-12-28 | Sleeping With the TV On? What to Play Instead | https://blog.auraflowfocus.com/sleeping-with-the-tv-on-what-to-play-instead/ | IndexNow: 200
+- 2026-12-29 | Greenhouse Sounds: Water, Leaves, and Glasshouse Calm | https://blog.auraflowfocus.com/greenhouse-sounds-water-leaves-and-glasshouse-calm/ | IndexNow: 200
