@@ -18,7 +18,7 @@ At AuraFlow, type anything at [auraflowfocus.com](https://auraflowfocus.com) and
 
 The rule for driving is simple: choose sounds that keep you present, not sounds made for sleep. Skip the slow, drowsy soundscapes you would use in bed. Leave the sleep timer and the bedtime worlds for home.
 
-What tends to suit a drive is a steady, mid-level layer — the kind of sound that stays the same while the road changes. A deep, even rumble is a good example, the same family explored in [brown noise for focus: the deep rumble, explained](../brown-noise-for-focus-the-deep-rumble-explained/). It blends naturally with engine and tire sound instead of fighting them.
+What tends to suit a drive is a steady, mid-level layer that stays the same while the road changes. A deep, even rumble is a good example, the family explored in [brown noise for focus: the deep rumble, explained](../brown-noise-for-focus-the-deep-rumble-explained/). It blends with engine and tire sound instead of fighting them.
 
 Moving water can work too, kept bright enough to feel awake. So can a gentle, rhythmic soundscape with a sense of forward motion — the rhythm of travel is part of why [train sounds](../train-sounds-for-sleep-why-the-rhythm-works/) feel so settling on the move.
 
@@ -67,7 +67,7 @@ Even, steady layers tend to work well: a deep rumble like brown noise, gently mo
 
 ### Should I use sleep sounds on a night drive?
 
-No. Sleep soundscapes are made for bed, not for the road. For a night drive, keep to brighter, alert-friendly focus sounds at a modest volume, take proper breaks, and stop and rest if tiredness arrives.
+No. Sleep soundscapes are made for bed, not the road. At night, keep to brighter, alert-friendly focus sounds at a modest volume, take breaks, and stop and rest if tiredness arrives.
 
 ### Do these sounds loop?
 
