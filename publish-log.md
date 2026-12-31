@@ -55,3 +55,4 @@
 - 2026-12-28 | Sleeping With the TV On? What to Play Instead | https://blog.auraflowfocus.com/sleeping-with-the-tv-on-what-to-play-instead/ | IndexNow: 200
 - 2026-12-29 | Greenhouse Sounds: Water, Leaves, and Glasshouse Calm | https://blog.auraflowfocus.com/greenhouse-sounds-water-leaves-and-glasshouse-calm/ | IndexNow: 200
 - 2026-12-30 | Focus Sounds for Long Drives and Commutes | https://blog.auraflowfocus.com/focus-sounds-for-long-drives-and-commutes/ | IndexNow: 200
+- 2026-12-31 | Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet | https://blog.auraflowfocus.com/hot-springs-and-geothermal-sounds-warm-water-deep-quiet/ | IndexNow: 200
