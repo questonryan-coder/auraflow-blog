@@ -4,12 +4,11 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 
 ## Queue (unused)
 
-1. Sounds for Yoga and Slow Stretching
-2. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
-3. Sounds for Puzzles, Crafts, and Slow Hobbies
-4. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
-5. Too Quiet to Sleep? Finding Your Right Level of Sound
-6. New Year, Better Sleep: A Gentle Sound Routine for January
+1. Storm-Watching From Indoors: Cozy Coastal Storm Sounds
+2. Sounds for Puzzles, Crafts, and Slow Hobbies
+3. Harbor Night Sounds: Water on Stone, Ropes, and Moorings
+4. Too Quiet to Sleep? Finding Your Right Level of Sound
+5. New Year, Better Sleep: A Gentle Sound Routine for January
 
 ## Used
 
@@ -68,3 +67,4 @@ The daily blog autopilot takes the FIRST unused topic, writes the post, and mark
 - 2026-12-29: Greenhouse Sounds: Water, Leaves, and Glasshouse Calm — greenhouse-sounds-water-leaves-and-glasshouse-calm
 - 2026-12-30: Focus Sounds for Long Drives and Commutes — focus-sounds-for-long-drives-and-commutes
 - 2026-12-31: Hot Springs and Geothermal Sounds: Warm Water, Deep Quiet — hot-springs-and-geothermal-sounds-warm-water-deep-quiet
+- 2027-01-01: Sounds for Yoga and Slow Stretching — sounds-for-yoga-and-slow-stretching
